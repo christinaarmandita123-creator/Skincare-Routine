@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Skincare Reminder App</title>
+  <link rel="stylesheet" href="jh.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Skincare Reminder</h1>
+    <p class="subtitle">Tutorial & Pengingat Skincare Harian</p>
+
+    <form id="formSkincare">
+      <label>Nama</label>
+      <input type="text" id="nama" required>
+
+      <label>Gender</label>
+      <select id="gender">
+        <option value="">-- Pilih --</option>
+        <option value="Pria">Pria</option>
+        <option value="Wanita">Wanita</option>
+      </select>
+
+      <label>Jenis Kulit</label>
+      <select id="kulit">
+        <option value="">-- Pilih --</option>
+        <option value="Kering">Kering</option>
+        <option value="Berminyak">Berminyak</option>
+        <option value="Kombinasi">Kombinasi</option>
+        <option value="Sensitif">Sensitif</option>
+      </select>
+
+      <label>Waktu Skincare</label>
+      <input type="time" id="waktu" required>
+
+      <button type="submit">Lihat Rekomendasi</button>
+    </form>
+
+    <div id="output"></div>
+  </div>
+
+  <script src="kj.js"></script>
+</body>
+</html>
